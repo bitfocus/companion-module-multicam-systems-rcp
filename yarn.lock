@@ -1659,7 +1659,7 @@ __metadata:
     tsx: "npm:^4.23.13"
     typescript: "npm:~6.0.3"
     typescript-eslint: "npm:^8.56.1"
-    ws: "npm:^8.18.3"
+    ws: "npm:^8.23.0"
   languageName: unknown
   linkType: soft
 
